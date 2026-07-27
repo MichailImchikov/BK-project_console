@@ -1,0 +1,17 @@
+C:\Users\Gangster777\Desktop\Униве\ProjectManagementSystem\ProjectManagementSystem\bin\Debug\net8.0\ProjectManagementSystem.exe
+C:\Users\Gangster777\Desktop\Униве\ProjectManagementSystem\ProjectManagementSystem\bin\Debug\net8.0\ProjectManagementSystem.deps.json
+C:\Users\Gangster777\Desktop\Униве\ProjectManagementSystem\ProjectManagementSystem\bin\Debug\net8.0\ProjectManagementSystem.runtimeconfig.json
+C:\Users\Gangster777\Desktop\Униве\ProjectManagementSystem\ProjectManagementSystem\bin\Debug\net8.0\ProjectManagementSystem.dll
+C:\Users\Gangster777\Desktop\Униве\ProjectManagementSystem\ProjectManagementSystem\bin\Debug\net8.0\ProjectManagementSystem.pdb
+C:\Users\Gangster777\Desktop\Униве\ProjectManagementSystem\ProjectManagementSystem\obj\Debug\net8.0\ProjectManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gangster777\Desktop\Униве\ProjectManagementSystem\ProjectManagementSystem\obj\Debug\net8.0\ProjectManagementSystem.AssemblyInfoInputs.cache
+C:\Users\Gangster777\Desktop\Униве\ProjectManagementSystem\ProjectManagementSystem\obj\Debug\net8.0\ProjectManagementSystem.AssemblyInfo.cs
+C:\Users\Gangster777\Desktop\Униве\ProjectManagementSystem\ProjectManagementSystem\obj\Debug\net8.0\ProjectManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\Gangster777\Desktop\Униве\ProjectManagementSystem\ProjectManagementSystem\obj\Debug\net8.0\ProjectManagementSystem.dll
+C:\Users\Gangster777\Desktop\Униве\ProjectManagementSystem\ProjectManagementSystem\obj\Debug\net8.0\refint\ProjectManagementSystem.dll
+C:\Users\Gangster777\Desktop\Униве\ProjectManagementSystem\ProjectManagementSystem\obj\Debug\net8.0\ProjectManagementSystem.pdb
+C:\Users\Gangster777\Desktop\Униве\ProjectManagementSystem\ProjectManagementSystem\obj\Debug\net8.0\ProjectManagementSystem.genruntimeconfig.cache
+C:\Users\Gangster777\Desktop\Униве\ProjectManagementSystem\ProjectManagementSystem\obj\Debug\net8.0\ref\ProjectManagementSystem.dll
+C:\Users\Gangster777\Desktop\Униве\ProjectManagementSystem\ProjectManagementSystem\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\Gangster777\Desktop\Униве\ProjectManagementSystem\ProjectManagementSystem\obj\Debug\net8.0\ProjectManagementSystem.csproj.AssemblyReference.cache
+C:\Users\Gangster777\Desktop\Униве\ProjectManagementSystem\ProjectManagementSystem\obj\Debug\net8.0\ProjectM.457DAF1E.Up2Date

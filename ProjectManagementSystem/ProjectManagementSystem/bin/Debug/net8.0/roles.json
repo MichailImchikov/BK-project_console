@@ -1,0 +1,16 @@
+[
+  {
+    "$type": "ProjectManagementSystem.Role.Manager, ProjectManagementSystem",
+    "Name": "Misha",
+    "Login": "1",
+    "Password": "2",
+    "RoleId": "2f594cfb-005c-4915-8d8a-ce66bc69cbd9"
+  },
+  {
+    "$type": "ProjectManagementSystem.Role.Worker, ProjectManagementSystem",
+    "Name": "Mark",
+    "Login": "11",
+    "Password": "22",
+    "RoleId": "5464c03d-26f7-4ce3-a54e-5aae280299ad"
+  }
+]
